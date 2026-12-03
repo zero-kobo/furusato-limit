@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ふるさと納税 上限額シミュレーター【2026年版】年収と家族で控除上限がわかる</title>
-<meta name="description" content="年収と家族構成を入れるだけで、2026年のふるさと納税の控除上限額(自己負担2,000円で済む寄附額の目安)がわかる無料シミュレーター。寄附した分を記録して、あといくら寄附できるかも確認できます。住民税決定通知書の数字からも計算できます。">
+<meta name="description" content="2026年分は12月31日の支払いまで。年収と家族構成を入れるだけで、2026年のふるさと納税の控除上限額(自己負担2,000円で済む寄附額の目安)がわかる無料シミュレーター。寄附した分を記録して、あといくら寄附できるかも確認できます。住民税決定通知書の数字からも計算できます。年末の駆け込みチェックつき。">
 <meta property="og:title" content="ふるさと納税 上限額シミュレーター【2026年版】">
 <meta property="og:description" content="年収と家族を入れるだけ。自己負担2,000円で済む寄附額と、あといくら寄附できるかがわかる無料ツールです。">
 <meta property="og:type" content="website">
@@ -24,6 +24,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"ふるさと納税の上限額(控除上限額)とは?","acceptedAnswer":{"@type":"Answer","text":"自己負担を2,000円だけにできる寄附額の目安です。これを超えて寄附した分は、税金から差し引かれず、自己負担になります。上限額は主に、年収と家族構成で決まる住民税の額から計算します。"}},
+{"@type":"Question","name":"年末ギリギリでも間に合う?","acceptedAnswer":{"@type":"Answer","text":"2026年分にするには、2026年12月31日までに支払いを済ませる必要があります。クレジットカード払いが確実で、銀行振込やコンビニ払いは入金が年明けになると翌年分になることがあります。年末はサイトが混み、自治体が受付を早めに締め切ることもあるので、早めが安心です。"}},
 {"@type":"Question","name":"2026年は基礎控除が増えたのに、上限額は増えないの?","acceptedAnswer":{"@type":"Answer","text":"上限額は主に住民税の額で決まります。2026年分で大きく増えたのは所得税の基礎控除で、住民税の基礎控除は43万円のままです。そのため、多くの会社員では上限額はほとんど変わりません。"}}]}
 </script>
 <style>
@@ -69,6 +70,7 @@ tr.t td{font-weight:700;border-bottom:0}tr.me td{background:var(--acb)}
 .dl li span{flex:1;overflow-wrap:anywhere}.dl li button{border:0;background:none;color:var(--mut);cursor:pointer;font-size:1rem;padding:2px 6px}
 .add{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.add input[type=text]{flex:1;min-width:120px}.add input[type=number]{width:110px;text-align:right}
 .msg{font-size:.85rem;padding:8px 10px;border-radius:8px;margin-top:10px;background:var(--okb);color:var(--ok)}.msg.w{background:var(--wnb);color:var(--wn)}
+.rush{border:2px solid var(--wn);background:var(--wnb)}.rush h2{color:var(--wn);margin:0 0 4px}.rush .cd{font-size:1.3rem;font-weight:800;color:var(--wn);margin:0 0 6px}.rush ol{margin:8px 0 4px;padding-left:1.3em;font-size:.88rem}.rush li{margin:0 0 7px}.rush summary{font-weight:700;cursor:pointer}.rush .lk{font-size:.85rem;margin:6px 0 0}.rush a{color:var(--wn)}
 .note{font-size:.76rem;color:var(--mut);line-height:1.6}
 .gl details{border-bottom:1px solid var(--ln);padding:8px 0}.gl details:last-child{border:0}
 .gl summary{font-weight:600;font-size:.95rem}.gl p{margin:6px 0 2px;font-size:.88rem;color:var(--mut)}
@@ -123,6 +125,20 @@ body{padding-bottom:56px}
 <h1>ふるさと納税 上限額シミュレーター<small>2026年版</small></h1>
 <p class="lead">年収と家族を入れるだけで、自己負担2,000円で済む寄附額の目安がわかります。<span id="dl"></span> <a id="jump" href="#s-how">はじめての方は、しくみから見る</a></p>
 
+<section class="card rush" id="s-rush" hidden>
+ <h2 id="rush_t">年末の駆け込みチェック</h2>
+ <p class="cd" id="rush_cd"></p>
+ <details id="rush_d"><summary id="rush_s">間に合わせるための5つの確認(タップで開きます)</summary>
+ <ol>
+ <li><b>「申し込み」ではなく「支払い」が12月31日までに必要</b>です。クレジットカード払いが確実です。銀行振込やコンビニ払いは、入金が年明けになると来年の分になることがあります。</li>
+ <li><b>年末は混みます。</b>サイトや決済が混雑したり、自治体によっては受付を早めに締め切ったりします。31日ギリギリは避けるのが安心です。</li>
+ <li><b>年収がまだ確定していない人は</b>、12月の給与・賞与を入れた見込みで計算し、結果に出る「安心ライン(9割)」を目安にすると、上限オーバーを防ぎやすくなります。</li>
+ <li><b>ワンストップ特例を使う人は</b>、寄附先は1年で5自治体まで。申請書は2027年1月10日必着です。年末の寄附は書類が年明けに届くことがあるので、オンライン申請ができる自治体だと楽です。</li>
+ <li><b>医療費控除や住宅ローン控除1年目などで確定申告をする人は</b>、ワンストップ特例が無効になります。ふるさと納税の分も申告に入れてください。</li>
+ </ol>
+ <p class="lk">→ <a href="nokori-waku/">残りの枠(数千円)の使いみち</a> ・ <a href="onestop/">ワンストップ特例と確定申告のどっち?</a></p>
+ </details>
+</section>
 <section class="card">
  <div class="top"><b>あなたの条件</b><button class="btn sm" id="reset" type="button">リセット</button></div>
  <label for="inc">年収(給与の額面・税込み)</label>
@@ -227,7 +243,7 @@ body{padding-bottom:56px}
 <details><summary>確定申告が必要なのはどんな人?</summary><p>寄附先が6自治体以上の人、医療費控除や住宅ローン控除の1年目などで確定申告をする人、個人事業主などです。確定申告をする場合は、ワンストップ特例の申請は無効になるので、ふるさと納税の分も申告に入れます。</p></details>
 <details><summary>住宅ローン控除を受けていると損する?</summary><p>ワンストップ特例を使う場合は、上限額はほとんど変わりません。確定申告で受ける場合は、住宅ローン控除で所得税が0円になると、ふるさと納税の控除が一部受けられないことがあります。心配な方は、少なめに寄附するか、税務署や自治体で確認してください。</p></details>
 <details><summary>残りの枠が中途半端なときは、どうすればいい?</summary><p>無理に使い切らなくて大丈夫です。寄附メモに入れると、「残りの枠の使いみち」に、残りの金額と、その金額に近い返礼品のさがし方が出ます。数千円からの返礼品(お米の小分け、日用品など)もあります。上限を超えた分は自己負担になるので、ぴったりを狙わず、安心ライン(9割)までにしておくのがおすすめです。くわしくは、<a href="nokori-waku/" style="color:var(--ac)">残り枠の使い切り方</a>をどうぞ。</p></details>
-<details><summary>いつまでに寄附すればいい?</summary><p>2026年分の上限で控除を受けるには、2026年12月31日までに寄附(支払い)を済ませます。年末は申し込みが集中するので、早めが安心です。</p></details>
+<details><summary>いつまでに寄附すればいい?</summary><p>2026年分の上限で控除を受けるには、2026年12月31日までに寄附(支払い)を済ませます。年末は申し込みが集中するので、早めが安心です。クレジットカード払いが確実で、銀行振込やコンビニ払いは、入金が年明けになると翌年分になることがあります。</p></details>
 <details><summary>2026年・2027年の制度の変更は?</summary><p>2025年10月から、仲介サイトがポイントを付けることが禁止されました。2026年10月からは、返礼品の地場産品の基準が厳しくなっています。また、2027年の寄附からは、特例控除に193万円(年収1億円相当)の上限ができる予定です。多くの人には影響しませんが、最新の情報は総務省などで確認してください。</p></details>
 <details><summary>住民税決定通知書のどこを見ればいい?</summary><p>給与明細と一緒に届く「特別徴収税額 決定通知書」の「所得割額」の行です。「市町村民税」と「道府県民税」の2つの欄を足します。去年ふるさと納税をした人は、その分だけ所得割額が減っているので、「税額控除額」のうち寄附金税額控除の分を足し戻してください。「税額控除前所得割額」の欄があれば、その数字をそのまま使えます。</p></details>
 <details><summary>住民税の所得割額とは?</summary><p>住民税のうち、所得に応じてかかる部分です(一律の「均等割」は含みません)。毎年5〜6月に勤務先から配られる「住民税決定通知書」に書かれています。</p></details>
@@ -244,7 +260,7 @@ body{padding-bottom:56px}
 <dt>お問い合わせ</dt><dd>不具合やご意見は、<a href="https://note.com/zero_kobo/n/n77f9b8b0fd67" target="_blank" rel="noopener noreferrer">解説記事(note)</a>のコメント欄にお寄せください。</dd>
 <dt>運営者のnote</dt><dd><a href="https://note.com/zero_kobo" target="_blank" rel="noopener noreferrer">note.com/zero_kobo</a></dd>
 <dt>ほかのツール</dt><dd><a href="https://zero-kobo.github.io/">ちいさなツール工房のツール一覧</a></dd>
-<dt>最終更新</dt><dd>2026年11月13日</dd>
+<dt>最終更新</dt><dd>2026年12月3日</dd>
 </dl>
 <h2>広告について</h2>
 <p>当サイトは、楽天アフィリエイトなどのアフィリエイトプログラムによる広告を掲載しています。広告には「PR」と表示します。広告の有無は、計算結果に影響しません。</p>
@@ -319,7 +335,14 @@ function calcAll(f){const c=calc(f);c.limEst=c.lim;c.nt=false;
  return c}
 /* ---- 表示 ---- */
 function deadline(){const now=new Date(),end=new Date(2026,11,31,23,59,59);const d=Math.ceil((end-now)/864e5);
- return d>0?`2026年分の寄附の締め切り(12月31日)まで、あと<b>${d}日</b>。`:'2026年分の寄附の受付は終わりました。'}
+ return d>1?`2026年分の寄附の締め切り(12月31日)まで、あと<b>${d}日</b>。`:d===1?'<b>今日(12月31日)が2026年分の締め切りです。</b>':'2026年分の寄附の受付は終わりました。'}
+// 12月は駆け込みチェック、1月1〜10日はワンストップ特例の申請期限を表示
+let rushDone=false;
+function rush(){if(rushDone)return;rushDone=true;const now=new Date(),y=now.getFullYear(),mo=now.getMonth(),dt=now.getDate();const el=$('rush_cd');if(!el)return;
+ if(y===2026&&mo===11){const d=Math.ceil((new Date(2026,11,31,23,59,59)-now)/864e5);
+  el.innerHTML=d>1?`締め切り(12月31日)まで あと${d}日`:'今日(12月31日)が締め切り';$('s-rush').hidden=false;if(d<=10)$('rush_d').open=true}
+ else if(y===2027&&mo===0&&dt<=10){$('rush_t').textContent='ワンストップ特例の申請はお済みですか?';$('rush_s').textContent='確認ポイント(タップで閉じます)';
+  el.innerHTML=dt<10?`申請書は1月10日必着 あと${11-dt}日`:'今日(1月10日)が申請書の必着日';$('rush_d').open=true;$('s-rush').hidden=false}}
 function rRes(c){
  if(c.lim<=2000)return `<p class="big">ほぼ0円</p><p class="mut">この条件では住民税(所得割)がかからない見込みのため、ふるさと納税をしても税金が戻りません。寄附すると全額が自己負担になります。</p>`;
  const safe=Math.floor(c.lim*.9/1000)*1000,used=MEMO.reduce((s,m)=>s+m.a,0);
@@ -380,7 +403,7 @@ function rTbl(){const incs=[300,400,500,600,700,800,900,1000,1200,1500];const co
  const rows=incs.map(v=>`<tr class="${v===me?'me':''}"><td>${v}万円</td>${cols.map(([sp,ip,tk])=>{const l=calc({...D,inc:v,sp,ip,tk}).lim;return `<td>${l>2000?(Math.floor(l/1000)/10).toFixed(1)+'万':'-'}</td>`}).join('')}</tr>`).join('');
  return `<table>${head}${rows}</table>`}
 function render(){const c=calcAll(F);$('fxv').textContent=c.lim<=2000?'ほぼ0円':'約'+yen(Math.floor(c.lim/100)*100);
- $('v-res').innerHTML=rRes(c);$('v-memo').innerHTML=rMemo(c);$('v-plan').innerHTML=rPlan(c);$('v-det').innerHTML=rDet(c);$('v-tbl').innerHTML=rTbl();$('dl').innerHTML=deadline();
+ $('v-res').innerHTML=rRes(c);$('v-memo').innerHTML=rMemo(c);$('v-plan').innerHTML=rPlan(c);$('v-det').innerHTML=rDet(c);$('v-tbl').innerHTML=rTbl();$('dl').innerHTML=deadline();rush();
  $('v-memo').querySelectorAll('button[data-i]').forEach(b=>b.onclick=()=>{MEMO.splice(+b.dataset.i,1);save();render()});
  const pk=$('pk');if(pk)pk.onclick=e=>{const b=e.target.closest('button');if(!b)return;PK=+b.dataset.k;render()};
  const fd=$('fd');if(fd)fd.onclick=e=>{const l=e.target.closest('a');if(l&&window.gtag)gtag('event','furusato_search_click',{category:l.dataset.c,split:PK})};
