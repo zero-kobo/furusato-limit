@@ -435,5 +435,6 @@ load();sync();render();
 /* 結果が画面の外にあるときだけ、下に結果を出す */
 if('IntersectionObserver' in window)new IntersectionObserver(e=>$('fx').classList.toggle('off',e[0].isIntersecting||!SH.res),{threshold:.15}).observe($('s-res'));
 </script>
+<script src="/pr.js" defer></script>
 </body>
 </html>
